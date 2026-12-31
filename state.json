@@ -4,23 +4,23 @@
     "url": "https://www.open-std.org/jtc1/sc22/wg21/docs/papers/"
   },
   "MSVC compiler versions": {
-    "sha256": "d5bf81fb5e895cce9980710e53d54551e6ab32648b2037395e2688fa75d4f926",
+    "sha256": "9c98d6c9866cf0b7676d2bc1157a9bc2787a59dd8a30cb3702f75e42e24aa10e",
     "url": "https://learn.microsoft.com/en-us/cpp/overview/compiler-versions?view=msvc-170"
   },
   "MSVC conformance and behavior changes": {
-    "sha256": "721bd76d7cf11cfacc9595b7771bdc1290efd23d30ad1ede29b038eafc35717d",
+    "sha256": "90aea59dfd73dff49b52e10f3070999b749c5a7165c9d974b1a7fb47dac793cb",
     "url": "https://learn.microsoft.com/en-us/cpp/overview/msvc-conformance-improvements?view=msvc-170"
   },
   "MSVC language conformance": {
-    "sha256": "24a42be211faf5e0bae09538f0a181e78c11d82fcf32d777162a6d52c8c6b384",
+    "sha256": "d645c0794fb207079444deee05c7fb28f9f6b1bf7938be247e5e304606ce28d8",
     "url": "https://learn.microsoft.com/en-us/cpp/overview/visual-cpp-language-conformance?view=msvc-170"
   },
   "MSVC what's new": {
-    "sha256": "2c024d9badeddd165568e661945ca0501b9940e14fc46112a7a4515a236c300e",
+    "sha256": "ccca143a6195ff0109e958a89b94750d130f341131b68ae7f18de1086caaf2dc",
     "url": "https://learn.microsoft.com/en-us/cpp/overview/what-s-new-for-msvc?view=msvc-170"
   },
   "Visual Studio release notes": {
-    "sha256": "7c44e1c27a2b3b90b57a08c976b8820963aef748492887671b22000a13c257a2",
+    "sha256": "672b5fd220bc1a680d45ab2ef1576e5603902c9d31d6c9777f3e1df0b164c230",
     "url": "https://learn.microsoft.com/en-us/visualstudio/releases/2026/release-notes"
   }
 }
